@@ -16,7 +16,6 @@ public class FolderExplorer {
             System.out.println();
             System.out.println("Total size: " + root.calculateSize() + " bytes");
 
-            // Demonstrate handling the custom invalid-size exception.
             try {
                 new File("invalid.txt", -1);
             } catch (InvalidFileSizeException exception) {
